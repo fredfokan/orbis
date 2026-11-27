@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+.idea/
+/build/
+dev.sh
+multi.sh
+frames.sh
+tap.sh

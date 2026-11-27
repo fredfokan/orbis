@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Build debug uniquement : kit de debug accessible sans Shizuku (voir DebugKit.kt). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application>
+        <!-- Démarré automatiquement au lancement de l'appli, avant toute activité. -->
+        <provider
+            android:name=".debugkit.DebugKitProvider"
+            android:authorities="${applicationId}.debugkit"
+            android:exported="false" />
+        <!-- Port HTTP local ; à changer par appli si plusieurs tournent en même temps. -->
+        <meta-data android:name="debugkit.port" android:value="8769" />
+    </application>
+</manifest>

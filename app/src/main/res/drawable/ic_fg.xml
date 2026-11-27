@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- orbite inclinée -->
+    <group android:rotation="-25" android:pivotX="54" android:pivotY="54">
+        <path android:strokeColor="#00F0FF" android:strokeWidth="2.2" android:fillColor="#00000000"
+            android:pathData="M24,54a30,11 0,1 0,60 0a30,11 0,1 0,-60 0z" />
+    </group>
+    <!-- étoile -->
+    <path android:fillColor="#FFD45A" android:pathData="M54,44a10,10 0,1 1,0 20a10,10 0,1 1,0 -20z" />
+    <path android:fillColor="#FFF6E6" android:pathData="M54,48a6,6 0,1 1,0 12a6,6 0,1 1,0 -12z" />
+    <!-- planète -->
+    <path android:fillColor="#FF2BD6" android:pathData="M79,38a4.5,4.5 0,1 1,0 9a4.5,4.5 0,1 1,0 -9z" />
+    <path android:fillColor="#00F0FF" android:pathData="M31,64a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+</vector>
